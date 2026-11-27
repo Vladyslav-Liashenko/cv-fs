@@ -92,14 +92,10 @@ body {
 .edu_li {
     display: flex;
 }
-.projects_link {
-    padding: 0px;
-}
 .edu_p_name {
     margin: 0%;
     margin-top: 10px;
-    min-width: 170px;
-    max-width: 170px;
+    min-width: 110px;
 }
 .edu_p {
     margin: 0%;
@@ -115,9 +111,16 @@ body {
 .date {
     margin: 0%;
 }
-a {
-    color: rgb(0, 63, 82);
-  }
-  a:visited, a:focus, a:hover {
+.colortext {
     color: #5695DE;
-  }
+}
+
+.front {
+    margin: 0px;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    color: #000000;
+}
